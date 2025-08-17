@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SVG to PNG Converter</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- 引入必要的库 -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/svg.js/3.1.1/svg.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.7.1/jszip.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>SVG to PNG Converter</h1>
+            <p>将SVG转换为多种尺寸的PNG图标</p>
+        </header>
+
+        <main>
+            <div class="upload-area" id="uploadArea">
+                <input type="file" id="fileInput" accept=".svg" hidden>
+                <div class="upload-content">
+                    <svg class="upload-icon" width="48" height="48" viewBox="0 0 24 24">
+                        <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/>
+                    </svg>
+                    <p>点击或拖拽SVG文件到这里</p>
+                </div>
+            </div>
+
+            <div class="preview-area" id="previewArea">
+                <div class="preview-grid">
+                    <div class="preview-item">
+                        <h3>16 x 16</h3>
+                        <canvas id="preview16" width="16" height="16"></canvas>
+                    </div>
+                    <div class="preview-item">
+                        <h3>32 x 32</h3>
+                        <canvas id="preview32" width="32" height="32"></canvas>
+                    </div>
+                    <div class="preview-item">
+                        <h3>48 x 48</h3>
+                        <canvas id="preview48" width="48" height="48"></canvas>
+                    </div>
+                    <div class="preview-item">
+                        <h3>128 x 128</h3>
+                        <canvas id="preview128" width="128" height="128"></canvas>
+                    </div>
+                </div>
+                <button id="downloadBtn" class="download-btn">下载所有图标</button>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html> 
